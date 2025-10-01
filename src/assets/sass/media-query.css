@@ -1,0 +1,364 @@
+/* MEDIA QUERY */
+@media only screen and (min-width: 2000px) {
+  .exclusive-categories {
+    margin-bottom: 35rem;
+  }
+  .exclusive-categories {
+    margin-bottom: 35rem;
+  }
+  .exclusive-images {
+    height: 600px;
+    overflow: hidden;
+  }
+}
+@media only screen and (max-width: 2000px) {
+  .exclusive-categories {
+    margin-bottom: 32rem;
+  }
+  .exclusive-categories {
+    margin-bottom: 30rem;
+  }
+  .exclusive-images {
+    height: 600px;
+    overflow: hidden;
+  }
+}
+@media only screen and (max-width: 1550px) {
+  .exclusive-categories {
+    margin-bottom: 24rem;
+  }
+  .exclusive-images {
+    height: auto;
+    overflow: auto;
+  }
+}
+@media only screen and (max-width: 1100px) {
+  .client-logo {
+    padding: 18px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .main-banner-heading {
+    font-size: 3rem;
+    line-height: 3.5rem;
+  }
+  .carousel-caption {
+    margin-right: -80px !important;
+  }
+  .md-none {
+    display: none;
+  }
+  .md-ps {
+    padding-left: 2rem !important;
+  }
+  .md-pe {
+    padding-right: 2rem !important;
+  }
+  .exclusive-categories {
+    margin-bottom: 18rem;
+  }
+  .exclusive-images {
+    display: flex;
+    flex-direction: column;
+    height: 1000px;
+  }
+  .exclusive-season,
+  .exclusive-price {
+    overflow: hidden;
+    height: 500px;
+  }
+  .exclusive-banner-heading {
+    font-size: 4rem;
+    line-height: 3.5rem;
+  }
+  .exclusive-off-heading {
+    font-size: 3.5rem;
+  }
+  .exclusive-categories {
+    margin-bottom: 32rem;
+  }
+  .exclusive-section {
+    margin-bottom: 38rem;
+  }
+}
+@media only screen and (max-width: 960px) {
+  .info-year {
+    font-size: 4rem;
+  }
+  .surprise-section {
+    padding: 6rem 0;
+  }
+  .exclusive-category {
+    margin-bottom: 2rem;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .main-section-heading,
+  .products-heading {
+    font-size: 2.75rem;
+  }
+  .main-banner-title-box {
+    justify-content: center;
+  }
+  .main-banner-heading {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+  .banner-button {
+    display: none;
+  }
+  .carousel-image {
+    margin-left: 50px;
+  }
+  .carousel-inner {
+    height: 600px;
+  }
+  .carousel-caption {
+    top: 100%;
+    align-items: center !important;
+  }
+  .carousel-caption-box {
+    margin-right: 80px;
+  }
+  .carousel-caption-price,
+  .carousel-caption-title {
+    text-align: center;
+  }
+  .carousel-caption-button {
+    display: none;
+  }
+  .slider-btn-left {
+    left: 5%;
+  }
+  .slider-btn-right {
+    right: 60%;
+  }
+  .exclusive-categories {
+    margin-bottom: 36rem;
+  }
+  .exclusive-banner-heading {
+    font-size: 2.2rem;
+    line-height: 2.4rem;
+  }
+  .exclusive-off-heading {
+    font-size: 2.2rem;
+  }
+  .surprise-heading {
+    font-size: 2rem;
+  }
+  .surprise-content-center {
+    justify-content: center;
+  }
+  .surprise-text-right {
+    order: 1;
+    width: 50% !important;
+    text-align: center;
+  }
+  .surprise-image {
+    order: 3;
+  }
+  .surprise-offside {
+    order: 2;
+    text-align: center;
+    width: 50% !important;
+  }
+  .surprise-gap {
+    margin-top: 0;
+  }
+  .surprise-digit {
+    font-size: 2rem;
+  }
+  .surprise-text-right h5,
+  .surprise-offside h5 {
+    font-size: 1.1rem !important;
+  }
+  .client-logo {
+    padding: 50px;
+  }
+  .gallery-container {
+    padding: 2.5rem !important;
+  }
+  .t-md-center {
+    text-align: center;
+  }
+  .copyright-button {
+    display: block;
+    margin: 0 auto;
+  }
+  .contact-heading {
+    margin-bottom: 1.5rem;
+  }
+  .contact-btn {
+    margin-top: 0.5rem;
+  }
+  .contact-tel {
+    font-size: 2rem;
+  }
+  .contact-email {
+    font-size: 1.5rem;
+  }
+  .products-wrapper {
+    padding: 0 1rem !important;
+  }
+  .qa-container {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+  .qa-content {
+    padding-top: 5rem !important;
+  }
+  .info-since,
+  .info-description {
+    text-align: center;
+  }
+  .info-year {
+    margin: 0 auto;
+  }
+  .info-shop:not(:last-child) {
+    margin-bottom: 0rem;
+  }
+  .info-percent {
+    font-size: 2rem;
+  }
+  .info-detail {
+    font-size: 0.8rem;
+  }
+  .info-wrapper {
+    justify-content: space-between !important;
+  }
+  .collection-container {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+  }
+  .collection-heading {
+    font-size: 2rem;
+  }
+  .collection-quote {
+    margin: 0 auto;
+    width: 10%;
+  }
+  .about-story {
+    padding-right: 0;
+    text-align: center;
+    border: none;
+  }
+  .inspirations-sections {
+    margin-top: 9rem;
+  }
+  .inspirations-digit {
+    margin-top: -7rem;
+    left: 80%;
+  }
+  .inspirations-digit-change {
+    margin-top: -7rem !important;
+    left: 20% !important;
+  }
+  .inspirations-heading {
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 2rem;
+  }
+  .inspirations-paragraph-color {
+    text-align: center;
+  }
+  .inspirations-button {
+    margin: 0 auto;
+    margin-top: 2rem;
+  }
+  .subscription-section {
+    padding-bottom: 2.5rem;
+  }
+  .subscription-heading br {
+    display: none;
+  }
+  .subscription-input {
+    width: 100%;
+  }
+  .subscription-button {
+    display: block;
+    width: 100%;
+    margin-left: 0;
+    margin-top: 1rem;
+  }
+  .md-none {
+    display: block;
+  }
+  .md-ps {
+    padding-left: 0 !important;
+  }
+  .md-pe {
+    padding-right: 0 !important;
+  }
+}
+@media only screen and (max-width: 600px) {
+  .popup-image-container,
+  .popup-close,
+  .index {
+    width: 90%;
+  }
+}
+@media only screen and (max-width: 575px) {
+  .home-percent,
+  .home-paragraph {
+    text-align: center;
+  }
+  .exclusive-images,
+  .exclusive-season,
+  .exclusive-price {
+    height: auto;
+  }
+}
+@media only screen and (max-width: 480px) {
+  .carousel-inner {
+    height: 500px;
+  }
+  .single-xl {
+    width: 100% !important;
+  }
+  .inspirations-paragraph {
+    font-size: 1.4rem;
+  }
+  .inspirations-quote {
+    width: 10%;
+  }
+  .inspirations-digit {
+    font-size: 9.5rem !important;
+  }
+  .exclusive-category {
+    margin-bottom: 0;
+  }
+}
+@media only screen and (max-width: 440px) {
+  .carousel-image {
+    margin-left: 35px;
+  }
+  .slider-btn-right {
+    left: 50%;
+  }
+  .surprise-digit-gap,
+  .surprise-gap {
+    margin-top: 2.5rem !important;
+  }
+  .surprise-text-right {
+    width: 100% !important;
+  }
+  .surprise-offside {
+    width: 100% !important;
+  }
+}
+@media only screen and (max-width: 400px) {
+  .carousel-inner {
+    height: 425px;
+  }
+  .client-logo {
+    padding: 35px;
+  }
+  .exclusive-off-description {
+    margin-bottom: 1rem !important;
+    margin-top: 0.5rem !important;
+  }
+  .exclusive-section,
+  .exclusive-categories {
+    margin-bottom: 30rem;
+  }
+}/*# sourceMappingURL=media-query.css.map */
