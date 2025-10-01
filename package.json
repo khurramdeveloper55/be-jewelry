@@ -4,8 +4,7 @@
     "description": "Website",
     "author": "",
     "scripts": {
-        "build": "gulp",
-        "start": "gulp serve",
+        "build": "gulp serve",
         "prod": "cross-env NODE_ENV=prod gulp"
     },
     "devDependencies": {
